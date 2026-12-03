@@ -60,15 +60,13 @@ describe('PlanItComponent', () => {
     mockDialog = { open: jest.fn() } as unknown as jest.Mocked<MatDialog>;
     mockRouter = { navigate: jest.fn() } as unknown as jest.Mocked<Router>;
     mockAuthService = {
-      getCurrentUser: jest
-        .fn()
-        .mockReturnValue({
-          id: 42,
-          email: 'test@example.com',
-          is_active: true,
-          is_admin: false,
-          is_superadmin: false,
-        }),
+      getCurrentUser: jest.fn().mockReturnValue({
+        id: 42,
+        email: 'test@example.com',
+        is_active: true,
+        is_admin: false,
+        is_superadmin: false,
+      }),
     } as unknown as jest.Mocked<AuthService>;
 
     // Simple mock that bypasses Angular Material's internal dialog logic
