@@ -8,12 +8,8 @@ describe('TaskEditDialogComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [
-        BrowserAnimationsModule,
-        TaskEditDialogComponent
-      ]
-    })
-    .compileComponents();
+      imports: [BrowserAnimationsModule, TaskEditDialogComponent],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(TaskEditDialogComponent);
     component = fixture.componentInstance;
