@@ -5,6 +5,7 @@
   ],
   "automerge": true,
   "automergeType": "pr",
+  "ignoreTests": false,
   "platformAutomerge": true,
   "packageRules": [
     {
