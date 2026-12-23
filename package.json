@@ -98,7 +98,7 @@
       "@modelcontextprotocol/sdk": "1.32.3"
     },
     "sonarqube-scanner": {
-      "axios": "1.22.0",
+      "axios": "1.23.0",
       "adm-zip": "0.6.1"
     }
   }
